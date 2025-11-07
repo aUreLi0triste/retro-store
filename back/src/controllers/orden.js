@@ -2,7 +2,6 @@ import repository from "../repository/orden.js";
 
 const findAll = (req, res) => {
     const orden  = repository.findAll();
-
     return res.status(200).json(orden);
 }
 

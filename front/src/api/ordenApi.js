@@ -9,3 +9,4 @@ const addItem = async (payload) => await base.post(endpoint, payload); // Llama 
 const api = { findAll, removeItem, removeAll, addItem}
 
 export default api;
+

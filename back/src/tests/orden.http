@@ -1,0 +1,39 @@
+GET http://localhost:3001/orden
+###
+
+GET http://localhost:3001/orden/1
+###
+
+POST http://localhost:3001/orden
+Content-Type: application/json
+
+{
+    "id": 0,
+    "name": "kjdiuaifsfal cmlñzvkxjhg",
+    "address": "Avenida Siempre Viva 742",
+    "items": [
+        {
+            "id": 1,
+            "titulo": "Mario 64",
+            "año": 1996,
+            "precio": 59.99,
+            "pais": "Japón",
+            "publisher": "Nintendo",
+            "cover": "https://upload.wikimedia.org/wikipedia/en/6/6a/Super_Mario_64_box_cover.jpg"
+        },
+        {
+            "id": 2,
+            "titulo": "The Legend of Zelda: Ocarina of Time",
+            "año": 1998,
+            "precio": 59.99,
+            "pais": "Japón",
+            "publisher": "Nintendo",
+            "cover": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg"
+        }
+    ],
+    "subtotal": 119.98
+}
+
+###
+
+DELETE http://localhost:3001/orden/3

@@ -12,7 +12,7 @@ const findByID = (id) =>{
 }
 
 const createOrden = (orden) =>{
-    const nuevaOrden = {...orden,id:nextID};
+    const nuevaOrden = {...orden,id:nextID++};
     ordenes.push(nuevaOrden)
     return nuevaOrden;
 }
